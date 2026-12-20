@@ -19,8 +19,8 @@ Bridging administration and computer science to structure data, streamline opera
 **[Guia IA Gratuita BR](https://github.com)**
 Open-source directory curating free AI tools for research, writing, design, and software development.
 
-**[Retail Sales SQL Analysis](https://github.com)**  
-SQL analysis of retail transactions evaluating category performance, regional revenue, and monthly trends.
+**[Financial Operations & KPI Pipeline](https://github.com)**  
+End-to-end data pipeline combining SQL schema design, Python KPI processing, unit tests, and executive reporting.
 
 
 ---
