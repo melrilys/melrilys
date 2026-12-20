@@ -1,16 +1,26 @@
-## Hi there 👋
+# Melrily
 
-<!--
-**melrilys/melrilys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science & Administration • Focus on Data, Product & Operations**
 
-Here are some ideas to get you started:
+Bridging administration and computer science to structure data, streamline operations, and build clear, user-centered systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Focus
+
+- **Data Architecture:** Relational modeling, SQL analysis, and turning raw information into structured insights.
+- **Product & Systems:** Prototyping, user journey design, and translating operational goals into clear specifications.
+- **Operations & Strategy:** Process optimization, async documentation, and practical AI workflows.
+
+---
+
+### Selected Work
+
+**[Guia IA Gratuita BR](https://github.com)**  
+Open-source directory curating free AI tools for research, writing, design, and software development.
+
+---
+
+### Collaboration
+
+Open to constructive discussions, technical contributions, and strategic projects. Feel free to reach out via Issues or Pull Requests.
