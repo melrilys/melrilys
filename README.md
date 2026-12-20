@@ -17,6 +17,7 @@ Bridging administration and computer science to structure data, streamline opera
 ### Selected Work
 
 **[Guia IA Gratuita BR](https://github.com)**
+
 Open-source directory curating free AI tools for research, writing, design, and software development.
 
 **[Retail Sales SQL Analysis](https://github.com)**  
