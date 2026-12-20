@@ -22,6 +22,9 @@ Open-source directory curating free AI tools for research, writing, design, and 
 **[Financial Operations & KPI Pipeline](https://github.com)**  
 End-to-end data pipeline combining SQL schema design, Python KPI processing, unit tests, and executive reporting.
 
+**[Bank Transaction Sanitizer](https://github.com)**  
+Python ETL pipeline for deduplicating, validating, and normalizing raw banking transaction data.
+
 
 ---
 
